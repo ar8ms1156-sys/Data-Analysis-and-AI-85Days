@@ -17,7 +17,7 @@
 
 ## 🖼️ 2. معاينة السجل المنظّم (Structured Data Preview)
 
-![HMG Patient Visits & Billing Log](https://github.com/ar8ms156-sys/Data-Analysis-and-AI-85Days/blob/main/Month-2/Day-19/Pictures/Screenshot%202026-11-30%20143022.png?raw=true)
+![HMG Patient Visits & Billing Log](Pictures/Screenshot%202026-11-30%20143022.png)
 
 > **ملاحظة:** الجدول مزوّد بصف إجماليات تلقائي (`Total Row`) وأزرار تصفية فورية (`Filter Controls`)، مع توحيد التواريخ واستعادة التنسيق السداسي لأرقام ملفات المرضى.
 
@@ -92,3 +92,4 @@
    ```
 2. افتح ملف `HMG_Patient_Visits_Billing_Log.xlsx` من مسار `Month-2/Day-19` باستخدام **Microsoft Excel**.
 3. استخدم أزرار التصفية (`Filter Arrows`) لاستعراض المؤشرات حسب الفرع أو العيادة أو حالة الدفع.
+
