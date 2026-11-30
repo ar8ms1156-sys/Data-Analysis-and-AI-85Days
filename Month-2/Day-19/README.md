@@ -92,4 +92,3 @@
    ```
 2. افتح ملف `HMG_Patient_Visits_Billing_Log.xlsx` من مسار `Month-2/Day-19` باستخدام **Microsoft Excel**.
 3. استخدم أزرار التصفية (`Filter Arrows`) لاستعراض المؤشرات حسب الفرع أو العيادة أو حالة الدفع.
-٤.
