@@ -17,7 +17,7 @@
 
 ## 🖼️ 2. معاينة السجل المنظّم (Structured Data Preview)
 
-![HMG Patient Visits & Billing Log](https://github.com/ar8ms156-sys/Data-Analysis-and-AI-85Days/blob/main/Month-2/Day-19/Pictures/Screenshot%202026-11-30%20143022.png)
+![HMG Patient Visits & Billing Log](https://github.com/ar8ms156-sys/Data-Analysis-and-AI-85Days/blob/main/Month-2/Day-19/Pictures/Screenshot%202026-11-30%20143022.png?raw=true)
 
 > **ملاحظة:** الجدول مزوّد بصف إجماليات تلقائي (`Total Row`) وأزرار تصفية فورية (`Filter Controls`)، مع توحيد التواريخ واستعادة التنسيق السداسي لأرقام ملفات المرضى.
 
