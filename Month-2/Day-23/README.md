@@ -113,4 +113,4 @@
 git clone [https://github.com/ar8ms1156-sys/Data-Analysis-and-AI-85Days.git](https://github.com/ar8ms1156-sys/Data-Analysis-and-AI-85Days.git)
 ```
 2. افتح المسار `Month-2/Day-23/` وشغّل ملف الإكسيل الخاص بالمشروع (**`Aramco_SABIC_SupplyChain.xlsx`**) عبر **Microsoft Excel 365** (ضروري لدعم دالة `XLOOKUP`).
-٣.
+
