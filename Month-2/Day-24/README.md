@@ -135,4 +135,4 @@
    git clone https://github.com/ar8ms1156-sys/Data-Analysis-and-AI-85Days.git
    ```
 2. الانتقال إلى مجلد المشروع `Month-2/Day-24` وفتح ملف **`KSA_Construction_Projects_Tracker.xlsx`** عبر **Microsoft Excel 365** (لضمان عمل دالة `XLOOKUP` و`NETWORKDAYS.INTL` بكفاءة كاملة).
-٣.
+
