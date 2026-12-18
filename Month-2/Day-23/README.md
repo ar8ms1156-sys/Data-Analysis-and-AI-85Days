@@ -1,4 +1,4 @@
-# 🛢️⚙️ KSA Oil & Gas Supply Chain Analytics | Excel Operations Tracker (2026)
+جع# 🛢️⚙️ KSA Oil & Gas Supply Chain Analytics | Excel Operations Tracker (2026)
 
 ![Excel](https://img.shields.io/badge/Microsoft%20Excel-365%20%7C%20Advanced-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![Functions](https://img.shields.io/badge/Lookup%20Engine-VLOOKUP%20%7C%20XLOOKUP%20%7C%20HLOOKUP-0F2C59?style=for-the-badge)
@@ -29,7 +29,7 @@
 
 ---
 
-## 3. 🖼️ معاينة الشيتات (Dashboard & Sheets Preview)
+## 3. 🖼️ معاينة الشيتات (Sheets Preview)
 
 ### أ) سجل الموردين الاستراتيجيين (`Suppliers Directory`)
 ![KSA Strategic Suppliers Directory](https://github.com/ar8ms1156-sys/Data-Analysis-and-AI-85Days/blob/main/Month-2/Day-23/Pictures/Screenshot%202026-12-18%20173752.png)
@@ -39,10 +39,6 @@
 
 ### ج) مصفوفة الجودة ورسوم الشحن والتخزين (`Shipping Matrix`)
 ![Freight, Quality & Storage Matrix](https://github.com/ar8ms1156-sys/Data-Analysis-and-AI-85Days/blob/main/Month-2/Day-23/Pictures/Screenshot%202026-12-18%20173826.png)
-
-### د) لوحة تتبع الشحنات والعمليات الرئيسية (`Shipment Operations Tracker`)
-> 💡 *استبدل اسم الصورة أدناه باسم لقطة شاشة شيت `Shipment` بعد رفعها داخل مجلد `Pictures`.*
-![Supply Chain & Procurement Operations Tracker](Pictures/Shipment_Tracker.png)
 
 ---
 
