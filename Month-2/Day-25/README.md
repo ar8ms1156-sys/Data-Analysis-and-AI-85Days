@@ -1,97 +1,106 @@
-<div align="center">
+# 🏙️ Riyadh Rentals Probability Analytics | Executive Excel Dashboard
 
-# 🏙️ Riyadh Rentals Probability Analytics
-### منصة تحليلات احتمالات سوق الإيجارات السكنية في مدينة الرياض (`n = 250`)
-
-![Status](https://img.shields.io/badge/Status-Completed-00D4FF?style=for-the-badge)
-![Excel](https://img.shields.io/badge/Excel-Pivot_Tables_%26_Dynamic_UI-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Stats](https://img.shields.io/badge/Applied_Stats-Probability_%26_Distributions-FF9E2C?style=for-the-badge)
-![Market](https://img.shields.io/badge/Market-Riyadh_%7C_KSA-006C35?style=for-the-badge)
-![Vision 2030](https://img.shields.io/badge/KSA-Vision_2030-D4AF37?style=for-the-badge)
-
-</div>
+![Excel](https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Pivot Tables](https://img.shields.io/badge/PIVOT_TABLES-0078D4?style=for-the-badge)
+![Applied Statistics](https://img.shields.io/badge/APPLIED_STATISTICS-00B4D8?style=for-the-badge)
+![Market](https://img.shields.io/badge/MARKET-RIYADH-1B4332?style=for-the-badge)
+![Region](https://img.shields.io/badge/REGION-SAUDI_ARABIA-006C35?style=for-the-badge)
+![Vision 2030](https://img.shields.io/badge/KSA_VISION-2030-D4AF37?style=for-the-badge)
 
 ---
 
 ## 📌 1. الملخص التنفيذي (Executive Summary)
-تحويل بيانات إعلانات إيجارات الشقق السنوية بالرياض (`Bayut` — عينة عشوائية محايدة `n = 250` بالريال السعودي `SAR`) إلى **لوحة تحكم تفاعلية (Excel Dark Mode Dashboard)** تقيس عدم اليقين في السعر وحالة التأثيث والتوزيع الجغرافي باستخدام الاحتمالات الشرطية والتوزيعات الإحصائية، دعماً لقرارات المستأجرين والمستثمرين العقاريين في إطار **رؤية السعودية 2030**.
+
+في إطار مستهدفات **رؤية المملكة العربية السعودية 2030** لتعزيز شفافية القطاع العقاري ودعم جودة القرارات السكنية والاستثمارية، يقدم هذا المشروع تحليلاً إحصائياً واحتمالياً تطبيقياً لسوق إيجارات الشقق السنوية في مدينة **الرياض** بالريال السعودي (`SAR`)، على عينة عشوائية محايدة حجمها **`n = 250` وحدة سكنية** مستخرجة من منصة **Bayut**.
+
+تم بناء لوحة تحكم تفاعلية (**Dark Mode Excel Dashboard**) مترابطة عبر **Pivot Tables** و**Slicers** لتقيس عدم اليقين في الأسعار وحالة التأثيث والتوزيع الجغرافي بدلاً من الاعتماد على التخمين.
 
 ---
 
-## 🖥️ 2. معاينة اللوحة التفاعلية (Dashboard Preview)
-<div align="center">
-  <img src="[https://github.com/ar8ms1156-sys/Data-Analysis-and-AI-85Days/blob/main/Month-2/Day-25/Screenshot%202026-12-21%20190217.png?raw=true](https://github.com/ar8ms1156-sys/Data-Analysis-and-AI-85Days/blob/main/Month-2/Day-25/Screenshot%202026-12-21%20190217.png?raw=true)" alt="Riyadh Rentals Probability Analytics Dashboard" width="100%"/>
-  <br/>
-  <sub>تصفية تفاعلية لحظية عبر <b>Select Zone</b> و<b>Furnishing Status</b> مربوطة بجميع الجداول المحورية عبر <b>Report Connections</b>.</sub>
-</div>
+## 🖥️ 2. معاينة اللوحة التفاعلية (Interactive Dashboard Preview)
+
+> ملاحظة: اللوحة مدعومة بتصفية تفاعلية كاملة (`Dynamic Cross-Filtering`) عبر شريطي **`Select Zone`** و**`Furnishing Status`** مع تحديث لحظي لكافة الكروت والرسوم البيانية.
+
+![Riyadh Rentals Probability Analytics Dashboard](./Screenshot%202026-12-21%20190217.png)
 
 ---
 
-## 📊 3. مؤشرات الأداء الرئيسية (KPIs — n = 250)
+## 📊 3. ملخص مؤشرات الأداء الرئيسية (KPIs Summary)
 
-| المؤشر (KPI) | القيمة | القراءة السوقية |
+| مؤشر الأداء (KPI) | القيمة الحالية | الدلالة الاستراتيجية |
 | :--- | :---: | :--- |
-| **حجم العينة (`Selected Sample`)** | **`250`** | عينة عشوائية بـ `Rand_k` من الشقق السنوية بالريال. |
-| **نسبة المفروش (`P(Furnished)`)** | **`16.00%`** | `40` مفروش مقابل `210` غير مفروش (`84.00%`). |
-| **اقتصادي (`P(Price < 50K)`)** | **`22.80%`** | أقل من `50,000` ريال سنوياً. |
-| **متوسط (`P(50K–100K)`)** | **`58.00%`** | الشريحة الأكبر والأكثر طلباً في الرياض. |
-| **مرتفع (`P(> 100K)`)** | **`19.20%`** | شقق فاخرة ومفروشة تتركز غالباً بالشمال. |
+| **حجم العينة (`Selected Sample n`)** | **`250`** | عينة عشوائية محايدة مسحوبة بـ `Rand_k` من الشقق السنوية بالرياض. |
+| **نسبة المفروش (`P(Furnished)`)** | **`16.00%`** | `40` شقة مفروشة مقابل `210` غير مفروشة (`84.00%`). |
+| **الشريحة الاقتصادية (`P(Price < 50K)`)** | **`22.80%`** | وحدات سكنية أقل من `50,000` ريال سنوياً. |
+| **الشريحة المتوسطة (`P(50K–100K)`)** | **`58.00%`** | الكتلة الأكبر والأكثر طلباً في سوق الرياض. |
+| **الشريحة المرتفعة (`P(> 100K)`)** | **`19.20%`** | شقق فاخرة ومفروشة تتركز غالباً في شمال الرياض. |
 
 ---
 
-## 🌍 4. الاحتمال الشرطي والاستقلالية (`North` vs `Furnished`)
+## 💡 4. التحليلات العميقة ورؤى السوق (Deep Market Insights)
 
-| المنطقة (`Zone`) | الحصة `P(Zone)` | `P(Furnished \| Zone)` | `P(Unfurnished \| Zone)` |
-| :--- | :---: | :---: | :---: |
-| **North** | `72.00%` (`180`) | **`18.89%`** (`34`) | `81.11%` |
-| **East** | `23.60%` (`59`) | **`1.69%`** | `98.31%` |
-| **West** | `2.40%` (`6`) | **`66.67%`** | `33.33%` |
-| **Central** | `2.00%` (`5`) | **`20.00%`** | `80.00%` |
+### أولاً: التحليل الجغرافي والاحتمال الشرطي (`P(Furnishing | Zone)`)
+* **الشمال (`North`):** يستحوذ على **`72.00%`** من العينة (`180` شقة) بنسبة تأثيث **`18.89%`** (`34` شقة مفروشة).
+* **الشرق (`East`):** يمثل **`23.60%`** من العينة (`59` شقة) وهو الأقل تأثيثاً بفارق واضح (**`1.69%`** فقط مفروش).
+* **الغرب (`West`) والوسط (`Central`):** نسبتا **`2.40%`** (`6` شقق، مفروش **`66.67%`**) و**`2.00%`** (`5` شقق، مفروش **`20.00%`**).
+* **اختبار الاستقلال (`North` vs `Furnished`):** المتغيران **غير مستقلين** لأن `P(A ∩ B) = 0.136` ≠ `P(A) × P(B) = 0.1152`، وكذلك `P(North | Furnished) = 0.850` ≠ `P(North) = 0.720`.
+* **نتيجة الفلتر (`North` + `Furnished`):** `n = 34` | `P(Furnished) = 100.00%` | `<50K = 5.88%` | `50K–100K = 23.53%` | **`>100K = 70.59%`**.
 
-* **الاستقلالية:** غير مستقلين — `P(A ∩ B) = 0.136` ≠ `P(A) × P(B) = 0.1152`، وكذلك `P(North | Furnished) = 0.850` ≠ `0.720`.
-* **اختبار الفلتر (`North` + `Furnished`):** `n = 34` | `P(Furnished) = 100%` | `<50K = 5.88%` | `50K–100K = 23.53%` | **`>100K = 70.59%`**.
+### ثانياً: التوزيعات الإحصائية والوصف الكمي
+* **الإحصاء الوصفي للسعر (`Price, SAR`):** المتوسط `77,499` | الوسيط `72,500` | الانحراف المعياري `42,639` | الالتواء **`+3.043`** (التواء يمين قوي) | المدى `19,200`–`420,000` ريال.
+* **التوزيعات المتقطعة (`Binomial` vs `Hypergeometric`):** عند سحب `n = 10` من `N = 250` (`K = 40`)، يتطابق المتوسط (`1.6`) ويتقارب التباين (`1.344` مقابل `1.295`) و`P(X ≥ 2)` (`0.492` مقابل `0.495`) لأن نسبة السحب `n/N = 4%` أقل من `10%`.
+* **التوزيعات المستمرة (`Normal` vs `Exponential`):** لا يمثّل أي منهما السعر بدقة؛ `Normal` توقّع `44.2%` لشريحة `50K–100K` مقابل `51.2%` فعلياً، و`Exponential` بالغ تحت `50K` (`47.5%` مقابل `22.8%`).
 
----
-
-## 🔬 5. أهم النتائج الإحصائية
-* **الوصف (`Part 1`):** السعر `Mean = 77,499` | `Median = 72,500` | `SD = 42,639` | `Skewness = +3.043` (التواء يمين قوي) | المدى: `19,200–420,000` ريال.
-* **المتقطعة (`Part 3` — `Binomial` vs `Hypergeometric`, `n=10, N=250, K=40`):** `E(X) = 1.6` لكليهما | `Var = 1.344` مقابل `1.295` | `P(X ≥ 2) = 0.492` مقابل `0.495` (متقاربان لأن `n/N = 4% < 10%`).
-* **المستمرة (`Part 4` — `Normal` vs `Exponential`):** لا يمثّل أي منهما السعر بدقة؛ `Normal` توقّع `44.2%` لشريحة `50K–100K` مقابل `51.2%` فعلياً، و`Exponential` بالغ تحت `50K` (`47.5%` مقابل `22.8%`).
-* **الارتباط (`Part 5`):** `r = -0.159` (`Cov = -592,617`) — علاقة خطية سالبة ضعيفة؛ والمساحة وحدها لا تحدد الإيجار. والتركيبة الخطية `W = Price + 2×Size` تطابقت نظرياً وفعلياً (`E[W] = 77,811`، `Var(W) = 1,815,752,021`).
+### ثالثاً: الارتباط والتركيبة الخطية (`Price` & `Size`)
+* معامل الارتباط **`r = -0.159`** (`Cov = -592,617`) يدل على ارتباط خطي سالب ضعيف جداً؛ لأن الشقق الواسعة في الشرق أرخص من شقق أصغر ومفروشة في الشمال.
+* تطابقت التركيبة الخطية **`W = 1×Price + 2×Size`** بين المعادلة النظرية والقيم المباشرة: `E[W] = 77,811` و`Var(W) = 1,815,752,021`.
 
 ---
 
-## ⚙️ 6. المعادلات الديناميكية (Anti-Break KPIs)
+## 🛠️ 5. هندسة البيانات والمعالجة (Data Pipeline & Modeling)
+
+تم بناء الملف عبر **11 شيتاً مترابطاً** لضمان فصل البيانات الخام عن التحليل ولوحة العرض:
+`Raw_Data` → `Clean_Data` → `Working_Data` (`Rand_k`) → `Sample_250` → `Analysis` → `Part2_Prob` → `Part3_Discrete` → `Part4_Continuous` → `Part5` → `Pivot_Prob` → `Dashboard`
+
+**صيغ الكروت الديناميكية (Anti-Break Excel Formulas):**
+
 ```excel
-// P(Furnished)
+// 1. P(Furnished) — يبحث عن صف Grand Total ديناميكياً
 =IFERROR(INDEX(G:G, MATCH("Grand Total", F:F, 0)), 0)
 
-// P(Price < 50K)
+// 2. P(Price < 50K) — مرتبط باسم الفئة وليس رقم الصف الثابت
 =IFERROR(INDEX(M:M, MATCH("0-49999", L:L, 0)), 0)
 
-// P(50K–100K)
+// 3. P(50K–100K) — يحمي الكارت من أخطاء #REF! عند الفلترة
 =IFERROR(INDEX(M:M, MATCH("50000-100000", L:L, 0)), 0)
 ```
 
 ---
 
-## 🎯 7. التوصيات والمحدودية
-1. **فرصة التأثيث:** مع وجود `84%` غير مفروش وتركز المفروش بالشمال فوق `100K` (`70.59%`)، تأثيث الشقق المتوسطة في الشمال والشرق يرفع العائد الإيجاري.
-2. **التركيز على الشريحة الوسطى (`50K–100K`):** تمثل `58%` من السوق وهي الأسرع تأجيراً.
-3. **الشفافية (Limitations):** عينتا `West` (`6`) و`Central` (`5`) صغيرتان للتعميم؛ والبيانات أسعار إعلانات وليست عقوداً فعلية؛ وفرق `51.2%` مقابل `58.00%` يرجع لحدود الشريحة (`<` مقابل `<=`).
+## 🎯 6. التوصيات الاستراتيجية (Strategic Recommendations)
+
+1. **فرصة التأثيث في الشمال والشرق:** مع وجود **`84.00%`** من الشقق غير مفروشة وتركّز **`70.59%`** من المفروش في الشمال فوق `100K` ريال، فإن تأثيث وحدات متوسطة المساحة يرفع العائد الإيجاري بوضوح.
+2. **استهداف الشريحة المتوسطة (`50K–100K`):** تمثل **`58.00%`** من السوق وهي الفئة الأسرع تأجيراً والأكثر توازناً للمطورين والمستثمرين.
+3. **شفافية وحدود البيانات (Limitations):** عينتا `West` (`6` وحدات) و`Central` (`5` وحدات) صغيرتان للتعميم، والبيانات تمثل أسعار إعلانات وليست عقوداً فعلية موثقة؛ كما يرجع فرق `51.2%` مقابل `58.00%` لاختلاف احتساب حدود الشريحة (`<` مقابل `<=`).
 
 ---
 
-## 🚀 8. التشغيل والأدوات
-* **الأدوات:** `Microsoft Excel` • `Pivot Tables & Charts` • `INDEX/MATCH + IFERROR` • `GitHub`
-* **المسار:** `Month-2/Day-25/BS214_Riyadh_Rentals.xlsx`
+## ⚙️ 7. أدوات العمل والتقنيات (Tech Stack)
+
+* **Microsoft Excel:** تنظيف البيانات، السحب العشوائي (`Rand_k`)، الحسابات الإحصائية، وتصميم الواجهة التفاعلية.
+* **Pivot Tables & Pivot Charts:** حساب الاحتمالات الشرطية وربطها بالـ `Slicers` عبر `Report Connections`.
+* **Dynamic Formulas (`INDEX/MATCH` + `IFERROR`):** تحديث الكروت لحظياً بدون أخطاء أثناء الفلترة.
+* **GitHub:** توثيق المشروع وإدارة النسخ والملفات.
+
+---
+
+## 🚀 8. كيفية تشغيل المشروع (How to Run)
 
 ```bash
-git clone https://github.com/ar8ms1156-sys/Data-Analysis-and-AI-85Days.git
+git clone [https://github.com/ar8ms1156-sys/Data-Analysis-and-AI-85Days.git](https://github.com/ar8ms1156-sys/Data-Analysis-and-AI-85Days.git)
 ```
 
-<div align="center">
-  <b>Ahmed Mohammed (مودي)</b> | Data Analyst & BI Specialist
-  <br/>
-  <sub>BS214 Probability & Statistics • Innovation University</sub>
-</div>
+1. انتقل إلى المجلد: `Month-2/Day-25`.
+2. افتح ملف **`BS214_Riyadh_Rentals.xlsx`** باستخدام **Microsoft Excel**.
+3. توجه إلى شيت **`Dashboard`** وتفاعل مباشرة عبر شريطي **`Select Zone`** و**`Furnishing Status`**.
+٤.
